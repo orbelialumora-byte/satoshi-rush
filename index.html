@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#08090b">
-<meta name="description" content="One mission. One Bitcoin. Join the Satoshi Rush.">
-<title>SATOSHI RUSH — One Mission. One Bitcoin.</title>
+<meta name="description" content="A pseudonymous personal Bitcoin fundraiser with a 2 BTC goal and transparent target allocations.">
+<title>SATOSHI RUSH — Two Goals. One Fresh Start.</title>
 <style>
 :root{--bg:#08090b;--panel:#111317;--line:#252830;--orange:#f7931a;--gold:#ffd27a;--muted:#a5a8b0;--white:#f8f8f5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#39200d 0,transparent 42%),var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
@@ -31,24 +31,32 @@ footer{padding:32px 0;border-top:1px solid #ffffff12;color:#858891;font-size:12p
 </head>
 <body>
 <div class="wrap">
-<nav><a class="logo" href="#">SATOSHI <b>RUSH</b></a><div class="navlinks"><a href="#mission">MISSION</a><a href="#donate">DONATE</a><a href="#ledger">LIVE LEDGER</a></div><span class="pill">1 BTC mission</span></nav>
+<nav><a class="logo" href="#">SATOSHI <b>RUSH</b></a><div class="navlinks"><a href="#mission">MISSION</a><a href="#allocation">ALLOCATIONS</a><a href="#donate">CONTRIBUTE</a><a href="#ledger">LIVE LEDGER</a></div><span class="pill">2 BTC fundraising goal</span></nav>
 <header class="hero">
-  <div class="eyebrow">A GLOBAL BITCOIN EXPERIMENT</div>
-  <h1>ONE MISSION.<br><span>ONE BITCOIN.</span></h1>
-  <p class="sub">A thousand small acts. One bold goal. Help push this public Bitcoin experiment toward its first whole BTC.</p>
+  <div class="eyebrow">A PSEUDONYMOUS PERSONAL FUNDRAISER</div>
+  <h1>TWO GOALS.<br><span>ONE FRESH START.</span></h1>
+  <p class="sub">A personal fundraising journey to address debt and work toward launching a bakery. Follow the public Bitcoin receipts and periodic progress reports.</p>
   <div class="coin" aria-label="Bitcoin coin">₿</div>
   <div class="actions"><a class="btn primary" href="#donate">JOIN THE MISSION ↗</a><a class="btn secondary" href="#ledger">VIEW LIVE LEDGER</a></div>
 </header>
 <section id="mission">
  <div class="section-head"><div class="eyebrow">THE MISSION</div><h2>Every satoshi moves the story.</h2><p>Transparent by design. Verifiable on the Bitcoin blockchain.</p></div>
  <div class="card progress-card">
-  <div class="stats"><div><div class="goal">TOTAL RECEIVED</div><div class="big" id="btc">— BTC</div></div><div class="goal">TARGET <b style="color:#fff">1.00000000 BTC</b><br><span id="percent">Waiting for wallet setup</span></div></div>
-  <div class="track"><div class="fill" id="fill"></div></div><div class="meta"><span id="sats">Blockchain data not connected</span><span>GOAL: 100,000,000 SATS</span></div>
-  <div class="notice">The progress bar and transaction list are designed to use public blockchain data. No donations or balances are simulated.</div>
+  <div class="stats"><div><div class="goal">TOTAL RECEIVED</div><div class="big" id="btc">— BTC</div></div><div class="goal">TOTAL GOAL <b style="color:#fff">2.00000000 BTC</b><br><span id="percent">Waiting for wallet setup</span></div></div>
+  <div class="track"><div class="fill" id="fill"></div></div><div class="meta"><span id="sats">Blockchain data not connected</span><span>GOAL: 200,000,000 SATS</span></div>
+  <div class="notice">The progress bar and transaction list use public blockchain data. No donations, balances, or rankings are simulated. Total received is compared with the 2 BTC goal.</div>
  </div>
 </section>
+<section id="allocation">
+ <div class="section-head"><div class="eyebrow">WHERE YOUR BITCOIN GOES</div><h2>Two target allocations.</h2><p>These are fundraising allocation goals, not funds already received or expenses already paid.</p></div>
+ <div class="grid">
+  <div class="card"><h3>Personal debt</h3><div class="big">1.00000000 BTC</div><p class="muted">50% target allocation toward personal debt repayment.</p></div>
+  <div class="card"><h3>Bakery launch</h3><div class="big">1.00000000 BTC</div><p class="muted">50% target allocation toward launching a bakery, including startup needs.</p></div>
+ </div>
+ <div class="notice">TOTAL FUNDRAISING GOAL: 2.00000000 BTC. Allocation targets describe intended goals only; they do not claim funds have been received, allocated, or spent. Periodic reports will summarize verified receipts and actual progress. Supporting receipts may be shared with sensitive personal details hidden.</div>
+</section>
 <section id="donate">
- <div class="section-head"><div class="eyebrow">MAKE YOUR MOVE</div><h2>Be part of the first BTC.</h2><p>Send only Bitcoin (BTC) to the address shown here.</p></div>
+ <div class="section-head"><div class="eyebrow">MAKE YOUR MOVE</div><h2>Support a fresh start.</h2><p>Send only Bitcoin (BTC) to the address shown here.</p></div>
  <div class="grid">
   <div class="card"><h3>₿ Send a contribution</h3><p class="muted">Scan the QR code with your Bitcoin wallet, or copy the public receiving address.</p><div class="qrbox" id="qr">Wallet address<br>not configured</div><div class="address" id="address">ADD_YOUR_BITCOIN_ADDRESS_IN_CONFIG</div><button class="btn primary" style="width:100%" id="copy">COPY BTC ADDRESS</button><p class="muted center" id="copymsg"></p></div>
   <div class="card"><h3>Before you send</h3><p class="muted">• Verify the address in your wallet before confirming.<br>• Send BTC on the Bitcoin network only.<br>• Network fees are set by your wallet and miners.<br>• A transaction may take time to confirm.<br>• Contributions are voluntary and irreversible.</p><div class="notice">Important: this is a public donation campaign, not an investment. No returns, rewards, or guaranteed outcomes are promised.</div></div>
@@ -58,7 +66,7 @@ footer{padding:32px 0;border-top:1px solid #ffffff12;color:#858891;font-size:12p
  <div class="section-head"><div class="eyebrow">NO SMOKE. JUST BLOCKCHAIN.</div><h2>The public ledger.</h2><p>Recent on-chain transactions to the configured address.</p></div>
  <div class="card ledger"><div class="meta"><span>TRANSACTION</span><span>AMOUNT · STATUS</span></div><div id="transactions" class="muted" style="padding:22px 0">Connect a Bitcoin address to load verified transactions.</div><div class="meta"><span id="updated">Not connected</span><a href="https://blockstream.info/" target="_blank" rel="noopener">BLOCK EXPLORER ↗</a></div><div class="error" id="error"></div></div>
 </section>
-<footer><div class="logo">SATOSHI <b>RUSH</b></div><p>One mission. One Bitcoin. Built for transparency.</p><p>Bitcoin is volatile. Donations are irreversible. Always verify the receiving address.</p></footer>
+<footer><div class="logo">SATOSHI <b>RUSH</b></div><p>Two target allocations. One personal fundraising journey, shared under a pseudonym.</p><p>Bitcoin is volatile. Donations are irreversible. Always verify the receiving address.</p></footer>
 </div>
 <script>
 /*
@@ -67,6 +75,7 @@ footer{padding:32px 0;border-top:1px solid #ffffff12;color:#858891;font-size:12p
 */
 const BTC_ADDRESS = "18JQR5RvEG239K65JdcUfkuRdfkviJDQ6Q";
 const API = "https://blockstream.info/api";
+const GOAL_SATS = 200000000;
 const $ = (id) => document.getElementById(id);
 function validAddress(a){return typeof a==="string" && a.length>=26 && a.length<=90 && !a.includes("ADD_");}
 function fmtBTC(sats){return (sats/1e8).toFixed(8);}
@@ -87,8 +96,8 @@ async function loadChainData(){
   const received=info.chain_stats.funded_txo_sum;
   const btc=received/1e8;
   $("btc").textContent=fmtBTC(received)+" BTC";
-  $("percent").textContent=Math.min(btc*100,100).toFixed(4)+"% complete";
-  $("fill").style.width=Math.min(btc*100,100)+"%";
+  $("percent").textContent=Math.min(received/GOAL_SATS*100,100).toFixed(4)+"% complete";
+  $("fill").style.width=Math.min(received/GOAL_SATS*100,100)+"%";
   $("sats").textContent=received.toLocaleString("en-US")+" SATS received · confirmed";
   $("transactions").innerHTML="";
   if(!txs.length){$("transactions").textContent="No transactions found yet. The first contribution will appear here.";}
